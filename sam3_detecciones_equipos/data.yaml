@@ -1,0 +1,4 @@
+train: ./images
+val: ./images
+nc: 3
+names: ['balon', 'jugador_blanco', 'jugador_verde']
